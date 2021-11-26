@@ -20,6 +20,44 @@ A module can contain
 
 
 
+The module includes a set of features and components, providing base Jahia template functionality:
+
+    Hide templates
+    Allows removing a particular template from the drop-down list of available templates
+    Navigation menu
+    Supports building navigation menus manually and in automatic mode
+    Lists
+    Supports managing lists in Jahia
+    Tagging
+    Uses the social tagging feature in Jahia
+    User Profile
+    Provides instructions on how to develop inline editable pages as available in user profile pages
+
+Jahia module directory
+
+The Jahia directory is structured like this:
+	
+webapps 
+	
+* javascript - contains all javascripts for the module 
+
+* css - contains all css for the module 
+	
+* resources - contains all resources for the module
+
+* icons - contains all icons for the module content definitions 
+
+* OSGI-INF - contains OSGi descriptors (for example, OSGi Blueprint)
+
+* META-INF 
+	
+     * spring - Spring XML files 
+	
+* definitions.cnd - definitions for the module 
+	
+* rules.drl - module rules 
+	
+* import.xml - content imported when the module is loaded the first time
 
 
 References: https://academy.jahia.com/digital-experience-manager/72/modules
