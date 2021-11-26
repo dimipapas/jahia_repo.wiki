@@ -19,6 +19,7 @@ A module can contain
 - Permissions and roles
 
 
+Ref: https://academy.jahia.com/documentation/system-administrator/jahia/8/administering-your-server/managing-modules-and-extensions/managing-modules
 
 The module includes a set of features and components, providing base Jahia template functionality:
 
