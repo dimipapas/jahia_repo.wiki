@@ -9,7 +9,7 @@ How to create a new Module
 * Module Group: org.jahia.modules
 * Sources folder: C:\jahia_dev\digital-factory-data\sources
 
-## **2)** Go into the folder tree to 
+## **2)** In order to define components & properties, go into the folder tree to 
      - Acme News
          - src
             - main
