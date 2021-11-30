@@ -81,7 +81,7 @@ How to create a new Module
 **[Save]** the properties
 
   At the end you will have the archtype in the file **definitions.cnd**:
-
+(You can find it in: 08:02)
 ***
 
 <acme = 'http://www.acme.org/nt'>
