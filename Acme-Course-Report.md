@@ -132,7 +132,7 @@ c) Now we'll set the image variable. Place the mouse cursor in the last line, th
 
 ## **15)** Create a Template
 
-In the Devolper Studio, create a new Template. In 
+### 15.1) In the Devolper Studio, create a new Template. In 
 
 **New** -> **New Module** -> **Module Type** -> **templatesSet**
 
@@ -145,4 +145,20 @@ Enter the following data:
 `Group ID: i.e. org.jahia.modules`
 
 `Source folder: i.e. C:\jahia_dev\digital-factory-data\sources`
+
+In the tree folder templates section, it will show you the next structure:
+
+- templates
+    - base
+       - home
+       - simple
+    - content-template
+
+### 15.2) Go to the home file and add the following contents
+
+ a) in **BootStrap 3**-> you will find: **Section / Container / Row / Grid**
+ 
+ b) In the form fill the following fields: - System Name: Your Name; - Grid: Predefined; Grid: 3/9; 
+
+
 
