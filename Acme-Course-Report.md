@@ -124,8 +124,25 @@ Start by typing the labels: `<h2></h2>` at the end of the file. Between this two
 
 a)_Place the mouse indicator between this two labels_
 
-b) Indent the code. Select from the **Type** the **group** _Properties_, and select from **Code Template** _Display property jcr:title_ . Now click on the [Add] button. You will get this
+b) Insert the code by selecting from the **Snippet Type** the **group** _Properties_, and by selecting from **Code Template** _Display property jcr:title_ . Now click on the [Add] button to indent the code. You will get this
 
 `<h2>${currentNode.properties['jcr:title'].string}</h2>` 
  
-c) Now we'll set the image variable. Place the mouse cursor in the last line, then select from the **indent Code** **Snippet type** the group _Properties_, select from **code template** _Set property image in variable_
+c) Now we'll set the image variable. Place the mouse cursor in the last line, then select from the **Insert Code Section** **Snippet type** the group _Properties_, and select from **code template** _Set property image in variable_
+
+## **15)** Create a Template
+
+In the Devolper Studio, create a new Template. In 
+
+**New** -> **New Module** -> **Module Type** -> **templatesSet**
+
+Enter the following data:
+
+`Module name: i.e. My Templates`
+
+`Module ID: i.e. my-templates`
+
+`Group ID: i.e. org.jahia.modules`
+
+`Source folder: i.e. C:\jahia_dev\digital-factory-data\sources`
+
