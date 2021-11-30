@@ -104,3 +104,28 @@ How to create a new Module
  - image (weakreference, picker[type='image'])
 ***
 ## **6)** Create and edit additional resources Languages
+
+## **7)** Add a View
+`(You can find it in:10:50)`
+
+   Go into the folder tree to:
+
+      - META Inf
+             - definitions.cnd
+                   - Acme News
+   
+_Right-click_ and select **Add view**
+
+Now you have a _Code Editor_ call it, **Debugger**
+
+You can start typing, at the end of the code you will find.
+
+Start by typing the labels: `<h2></h2>` at the end of the file. Between this two labels, we'll indent a code. 
+
+a)_Place the mouse indicator between this two labels_
+
+b) Indent the code. Select from the **Type** the **group** _Properties_, and select from **Code Template** _Display property jcr:title_ . Now click on the [Add] button. You will get this
+
+`<h2>${currentNode.properties['jcr:title'].string}</h2>_` 
+ 
+
