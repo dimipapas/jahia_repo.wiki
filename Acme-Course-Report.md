@@ -128,4 +128,4 @@ b) Indent the code. Select from the **Type** the **group** _Properties_, and sel
 
 `<h2>${currentNode.properties['jcr:title'].string}</h2>` 
  
-
+c) Now we'll set the image variable. Place the mouse cursor in the last line, then select from the **indent Code** **Snippet type** the group _Properties_, select from **code template** _Set property image in variable_
