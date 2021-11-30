@@ -118,7 +118,7 @@ _Right-click_ and select **Add view**
 
 Now you have a _Code Editor_ call it, **Debugger**
 
-You can start typing, at the end of the code you will find.
+You can start typing, at the end of the code, that you will find.
 
 Start by typing the labels: `<h2></h2>` at the end of the file. Between this two labels, we'll indent a code. 
 
