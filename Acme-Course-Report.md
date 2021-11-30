@@ -10,12 +10,12 @@ How to create a new Module
 * Sources folder: C:\jahia_dev\digital-factory-data\sources
 
 ## **2)** Go into the folder tree to 
-    * Acme News
-        * src
-           * main
-              * resources
-                   * META-Inf
-                       * definitions.cnd
+     - Acme News
+         - src
+            - main
+               - resources
+                    - META-Inf
+                        - definitions.cnd
 
  Select: **New node type namespace**,  from the _righ-click menu
              ( good practice to use namespace to define components. especially when we area working on large projects)
@@ -42,7 +42,7 @@ How to create a new Module
 
 **[Save]** the defintions
 
-  At the end you will have in the file **definitions.cnd**:
+  At the end you will have the archtype in the file **definitions.cnd**:
 
 ***
 
@@ -61,10 +61,46 @@ How to create a new Module
 
 [acme:acmeNews] > jnt:content, acmeMix:acmeComponents, mix:title
 
-   
+***
+
+## **5)** We add the properties to the node recently created. We'll go to the _Acme News_ node and edit.
+
+   In the folder tree go to the node Acme News:
+
+    - META-inf
+         - definitions.cnd
+             - Acme News
+
+   _Right-click_ to edit, then goto the Properties tab
+
+    Add the following items
+* **jcr:title**  Change, the _Scoreboost_ to **3**; In the _Title_ write **Acme News Title**
+* **body**  Change, the _Selector type_ to **RichText**; In the _Title_ write **Acme News Body**
+* **image** Change, the _Required type_ to **Weakreference**; _Selector type_ to **Picker**; Add _Selector options_ to **type=image**; In the _Title_ write **Acme News Image**
+
+**[Save]** the properties
+
+  At the end you will have the archtype in the file **definitions.cnd**:
+
+***
+
+<acme = 'http://www.acme.org/nt'>
+
+<acmeMix = 'http://www.acme.org/mix'>
+
+<jmix = 'http://www.jahia.org/jahia/mix/1.0'>
+
+<jnt = 'http://www.jahia.org/jahia/nt/1.0'>
+
+<mix = 'http://www.jcp.org/jcr/mix/1.0'>
 
 
+[acmeMix:acmeComponents] > jmix:droppableContent mixin
 
+[acme:acmeNews] > jnt:content, acmeMix:acmeComponents, mix:title
 
-
-
+ - jcr:title (string) scoreboost=3.0
+ - body (string, richtext)
+ - image (weakreference, picker[type='image'])
+***
+## **6)** Create and edit additional resources Languages
