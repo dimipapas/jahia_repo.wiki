@@ -76,7 +76,7 @@ How to create a new Module
     Add the following items
 * **jcr:title**  Change, the _Scoreboost_ to **3**; In the _Title_ write **Acme News Title**
 * **body**  Change, the _Selector type_ to **RichText**; In the _Title_ write **Acme News Body**
-* **image** Change, the _Required type_ to **Weakreference**; _Selector type_ to **Picker**; Add _Selector options_ to **type=image**; In the _Title_ write **Acme News Image**
+* **image** Change, the _Required type_ to **Weakreference**; _Selector type_ to **Picker**; Add _Selector options_ to **type=image**; In the _Title_ write **Acme News Image**.You can find it in:07:55
 
 **[Save]** the properties
 
