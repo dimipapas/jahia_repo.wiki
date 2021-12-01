@@ -132,9 +132,25 @@ c) Now we'll set the image variable. Place the mouse cursor in the last line, th
 
 ## **15)** Create a Template
 
+Be shure to have the following dependencies for the new templates
+
+* Bootstrap 3 Components
+* Bootstrap 3 Core
+* Default Jahia Templates
+* Font Awesome 
+* Jahia App-shell
+* Jahia Calendar
+* Jahia News
+* Jahia jQuery
+
+...among others....
+
+
 ### 15.1) In the Devolper Studio, create a new Template. In 
 
 **New** -> **New Module** -> **Module Type** -> **templatesSet**
+
+**Important Note**: Only **Modules**, will be available for new projects, **templateSet** will be only accesible from another Module.
 
 Enter the following data:
 
