@@ -17,8 +17,8 @@ How to create a new Module
                     - META-Inf
                         - definitions.cnd
 
- Select: **New node type namespace**,  from the _righ-click menu
-             ( good practice to use namespace to define components. especially when we area working on large projects)
+ Then select: **New node type namespace**,  from the _righ-click menu
+             ( good practice to use namespace to define components. especially when we are working on large projects)
 
 ## **3)** Enter two values or ntns (node type namespace)
 
