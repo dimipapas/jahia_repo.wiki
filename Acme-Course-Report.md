@@ -22,10 +22,10 @@ How to create a new Module
 
 ## **3)** Enter two values or ntns (node type namespace)
 
-   a) In Prefix box, write acme.
+   a) In Prefix box, write **acme**.
       in the URI box, write http://www.acme.org/nt
 
-   b) In Prefix box, write acmeMix
+   b) In Prefix box, write **acmeMix**
       in the URI box, write http:// www.acme.org/mix
 
    Save it. We don't view it into the definition file, because we don't use it already.
