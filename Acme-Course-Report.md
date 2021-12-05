@@ -116,7 +116,7 @@ How to create a new Module
    
 _Right-click_ and select **Add view**
 
-Now you have a _Code Editor_ call it, **Debugger**
+Now you have a _Code Editor_ call it, **Modeler**
 
 You can start typing, at the end of the code, that you will find.
 
